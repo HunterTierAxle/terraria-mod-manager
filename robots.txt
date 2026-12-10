@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://huntertieraxle.github.io/terraria-mod-manager/sitemap.xml
